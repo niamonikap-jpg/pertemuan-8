@@ -1,0 +1,21 @@
+{
+  "name": "niamonika/exception-phpunit",
+  "description": "Exception Handling dan PHPUnit - Nia Monika Putri (24.24.029898)",
+  "type": "project",
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Tests\\": "tests/"
+    }
+  },
+  "require": {
+    "php": ">=8.2"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^11.0"
+  }
+}
